@@ -11,7 +11,7 @@ For more information about _MATCODE's MPRESS_ ,visit their website: [www.matco
 
 _Screenshot:_
 
-![](http://download-codeplex.sec.s-msft.com/Download?ProjectName=mpressgui&DownloadId=1459282)
+![](https://raw.githubusercontent.com/wiki/GerardBalaoro/mpressgui/Screenshot.png)
 
 **_Mpress features_**:
 
